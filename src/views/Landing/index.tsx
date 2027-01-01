@@ -1,4 +1,5 @@
 import Footer from '@layouts/Footer'
+import CareerAssistant from '../../features/career-assistant/CareerAssistant'
 import EducationSection from './partials/Education'
 import ExperienceSection from './partials/Experience'
 import GithubSection from './partials/Github'
@@ -19,6 +20,7 @@ function LandingPage() {
       <GithubSection />
 
       <Footer />
+      <CareerAssistant />
     </div>
   )
 }

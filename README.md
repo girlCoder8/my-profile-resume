@@ -40,3 +40,6 @@ This template comes with several essential features:
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=girlCoder8&rank_icon=github&custom_title=Barb%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=omni)](https://github-stats-extended.vercel.app/api?username=girlCoder8&rank_icon=github&custom_title=Barb%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=omni)
 
+
+## Barb AI & visitor analytics
+See [setup, privacy, and Vercel deployment](docs/CAREER_ASSISTANT_AND_ANALYTICS.md). The career assistant needs no AI key; real visitor counts require durable Upstash Redis configuration. Private analytics is available at /analytics after setting a strong administrator password.

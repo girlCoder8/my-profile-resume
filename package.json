@@ -21,7 +21,8 @@
     "prettier:check": "prettier --check \"**/*.{ts,tsx}\"",
     "prettier:write": "prettier --write \"**/*.{ts,tsx}\"",
     "storybook": "start-storybook -p 7001",
-    "storybook:build": "build-storybook"
+    "storybook:build": "build-storybook",
+    "test:features": "jest --config jest.features.config.cjs --runInBand"
   },
   "dependencies": {
     "@emotion/react": "^11.10.5",
